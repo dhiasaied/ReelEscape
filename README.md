@@ -1,70 +1,136 @@
-# Getting Started with Create React App
+# ReelEscape
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> A cinematic movie and series discovery interface built with React.
 
-## Available Scripts
+## Overview
 
-In the project directory, you can run:
+ReelEscape is a React application inspired by modern streaming platforms. Visitors explore films and series, search the catalogue, open detailed pages and build a personal list.
 
-### `npm start`
+The catalogue is stored in the project. ReelEscape is an interface demonstration and does not stream complete films.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Project Objectives
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Create an immersive way to discover films and series.
+- Make search and navigation quick.
+- Help visitors save titles of interest.
+- Demonstrate a rich, responsive React interface.
 
-### `npm test`
+## Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Discovery
 
-### `npm run build`
+- Animated hero carousel
+- Home, films, series, and new and popular pages
+- Catalogue search and categories
+- Movie details with YouTube trailer identifiers
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Personalisation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- My List saved between visits
+- Notification page
+- Gift page
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Interface
 
-### `npm run eject`
+- Reusable movie cards and grids
+- Feature dialogs
+- Responsive navigation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Technologies Used
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Technology | Usage |
+|---|---|
+| React 19 | User interface |
+| React Router 6 | Client-side navigation |
+| Bootstrap 5 and Bootstrap Icons | Layout and icons |
+| Create React App 5 | Development, testing and build tooling |
+| React Testing Library and Jest | Automated tests |
+| SweetAlert2 (CDN) | Dialogs on the notification page |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## UI/UX Design
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+A near-black background `#0A0A0A` keeps attention on film artwork. Electric blue, turquoise and coral accents bring energy to the interface, while glow, carousel and card animations create a cinematic rhythm.
 
-## Learn More
+## Project Architecture
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+React Router maps each main experience to a page. `movies.js` supplies the catalogue and search functions, and `MyListContext` shares the personal list across the application. Cards, grids, dialogs and navigation are reusable components.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Installation
 
-### Code Splitting
+**Requirements:** Node.js and npm.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+git clone https://github.com/dhiasaied/ReelEscape.git
+cd ReelEscape
+npm install
+```
 
-### Analyzing the Bundle Size
+## Getting Started
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm start
+```
 
-### Making a Progressive Web App
+Open `http://localhost:3000`. Other available commands are:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm test
+npm run build
+```
 
-### Advanced Configuration
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```text
+ReelEscape/
+├── public/                       # HTML template and application icons
+├── src/components/               # Navigation, carousel, cards, grid and dialogs
+├── src/context/MyListContext.js  # Saved personal list
+├── src/data/movies.js            # Catalogue and search functions
+├── src/pages/                    # Application pages
+└── src/App.js                    # Routes and application shell
+```
 
-### Deployment
+## Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+No API key or environment file is required. Titles and trailer identifiers are edited in `src/data/movies.js`. Trailers, remote artwork and notification dialogs require an internet connection.
 
-### `npm run build` fails to minify
+## Screenshots & Preview
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Screenshots have not been added to this repository yet. To preview the project, run it locally as described in [Getting Started](#getting-started).
+
+## Video Presentation
+
+No video presentation is currently available for this project.
+
+## Performance & Optimization
+
+- Supported images use native lazy loading.
+- The catalogue is available locally without an API request.
+- `npm run build` creates an optimised production version.
+
+## Responsive Design
+
+Media queries at 480, 576, 768, 992 and 1200 pixels adapt navigation, carousels and grids to phones, tablets and desktops. Reduced motion is considered in selected animations.
+
+## Security
+
+The application has no authentication and collects no personal account information. Only saved title identifiers are stored in `localStorage`. External trailers and scripts are subject to the policies of their providers.
+
+## Future Improvements
+
+- Connect the catalogue to a film information API.
+- Add secure user accounts.
+- Synchronise the personal list between devices.
+- Expand automated test coverage.
+
+## Author
+
+**Dhia Eddine Saied** - Full Stack Developer and UI/UX Designer
+
+- GitHub: [@dhiasaied](https://github.com/dhiasaied)
+- LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
+- TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
+
+## License
+
+© Dhia Eddine Saied — All Rights Reserved.
