@@ -4,7 +4,7 @@
 
 ## Overview
 
-ReelEscape is a React application inspired by modern streaming platforms. Visitors explore films and series, search the catalogue, open detailed pages and build a personal list.
+ReelEscape is a React application in the style of modern streaming platforms. Visitors explore films and series, search the catalogue, open detailed pages and build a personal list.
 
 The catalogue is stored in the project. ReelEscape is an interface demonstration and does not stream complete films.
 
